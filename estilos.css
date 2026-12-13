@@ -1,0 +1,90 @@
+
+/* Diseño general de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #38a396;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    background-color: #333;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Espacio de imagen grande */
+#imagen {
+    width: 80%;
+    height: 350px;
+    margin: 25px auto;
+    border: 3px solid #333;
+    border-radius: 10px;
+
+    background-color: rgb(175, 47, 47);
+    background-image: url('');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #333;
+    font-size: 22px;
+    padding: 10px;
+}
+
+/* Organización de las seis imágenes */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Diseño de cada fotografía */
+.galeria img {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+
+    border: 3px solid #333;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.galeria img:hover {
+    transform: scale(1.05);
+    border-color: #e63946;
+}
+
+/* Indicador visible al seleccionar con teclado */
+.galeria img:focus {
+    outline: 4px solid #e63946;
+    outline-offset: 4px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    #imagen {
+        width: 95%;
+        height: 250px;
+    }
+
+    .galeria img {
+        width: 140px;
+        height: 110px;
+    }
+}

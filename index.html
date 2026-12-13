@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería Accesible</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body onload="addTabIndex()">
+
+    <header>
+        <h1>Mi Galería Fotográfica</h1>
+        <p>Explora las imágenes utilizando el mouse o el teclado.</p>
+    </header>
+
+    <main>
+
+        <!-- Espacio para mostrar la imagen grande -->
+        <div id="imagen">
+            Pase el ratón por encima de una imagen para mostrarla aquí
+        </div>
+
+        <!-- Galería de seis fotografías -->
+        <div class="galeria">
+
+            <img src="imagenes/imagen1.jpeg"
+                 alt="STRAY KIDS"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img src="imagenes/imagen2.jpeg"
+                 alt="BTS"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img src="imagenes/imagen3.jpeg"
+                 alt="BLUE LOCK"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img src="imagenes/imagen4.jpeg"
+                 alt="SOLO LEVENLIN"
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img src="imagenes/imagen5.jpeg"
+                 alt="CAMPO DE FLORES MORADAS "
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+            <img src="imagenes/imagen6.jpeg"
+                 alt="BTS PEQUEÑOS "
+                 onmouseover="upDate(this)"
+                 onmouseleave="undo()"
+                 onfocus="upDate(this)"
+                 onblur="undo()">
+
+        </div>
+
+    </main>
+
+    <script src="funciones.js"></script>
+
+</body>
+</html>
